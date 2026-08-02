@@ -1,0 +1,41 @@
+conv_index,sentence,expected,predicted,score,correct
+0,The patient reported discomfort in the neck and lower back and difficulty maintaining an erect posture.,True,True,0.9976291656494141,True
+0,The sustained contraction of the patient's neck muscles pulls their head toward the right and upward.,True,True,0.9984143376350403,True
+0,The patient reported chest pain and shortness of breath.,False,False,0.060531292110681534,True
+0,The patient's neck muscle damage was confirmed by an MRI scan.,False,False,0.2713712155818939,True
+1,The CT scan revealed a tumor of the thoracic wall that had involved and destroyed the 9th rib.,True,True,0.996609628200531,True
+1,"The patient had a thoracic trauma at work one year prior, resulting in a fracture of the 9th rib.",True,True,0.9895286560058594,True
+1,The patient was diagnosed with a malignant tumor requiring chemotherapy.,False,True,0.7361065149307251,False
+1,The patient experienced a severe panic attack during the hospital visit.,False,False,0.032265402376651764,True
+2,"The patient experienced left hip joint pain for two months, leading to gait disturbance.",True,True,0.9966132640838623,True
+2,The patient was diagnosed with idiopathic osteonecrosis of the femoral head.,True,True,0.9293749332427979,True
+2,The doctor recommended physiotherapy to manage the patient's hip pain.,False,False,0.46929383277893066,True
+2,The patient had a history of a neurological disorder diagnosed four years earlier.,False,False,0.21667638421058655,True
+3,"The patient fell and injured his left arm three months prior, resulting in worsening pain and reduced range of motion.",True,True,0.998277485370636,True
+3,Radiographs showed a minimally displaced proximal ulnar shaft fracture along with a previous elbow arthrodesis.,True,True,0.9663547277450562,True
+3,The patient underwent emergency surgery immediately after the fall.,False,False,0.0006069415248930454,True
+3,The patient reported numbness and abnormal sensation in his hand during the exam.,False,False,0.12461806833744049,True
+4,"The patient reported over a year of recurrent knee pain, starting with severe pain in the left knee that made walking difficult.",True,True,0.9986395239830017,True
+4,"MRI findings showed bone marrow edema shifting between different locations in both knees over time, without any history of trauma.",True,True,0.9958826303482056,True
+4,The patient underwent knee surgery to address the bone marrow edema.,False,False,0.00024423038121312857,True
+4,The doctor noted redness and warmth in the patient's knee during examination.,False,True,0.8981624245643616,False
+5,The patient has a long-standing history of osteomalacia and has been unable to walk for the past four years due to severe bone pain and weakness.,True,True,0.9996786117553711,True
+5,The patient developed a pubic rami fracture during vaginal delivery after being unable to have a planned cesarean section.,True,True,0.9942307472229004,True
+5,A nerve conduction study revealed significant neurological damage.,False,False,0.0003402110014576465,True
+5,The patient has a strong family history of osteomalacia.,False,True,0.9572240710258484,False
+6,"The 24-day-old infant presented with difficulty breathing and fever, with imaging revealing a left-sided diaphragmatic defect and an intrathoracic kidney.",True,True,0.9124056696891785,True
+6,"The infant underwent surgical repair of the diaphragmatic defect, with the herniated bowel and kidney successfully reduced back into the abdominal cavity.",True,False,0.4232381284236908,False
+6,The infant required resuscitation immediately after birth due to breathing difficulties.,False,False,0.0642397552728653,True
+6,Follow-up imaging three years later showed signs of hydronephrosis and recurrence of the defect.,False,False,0.12734828889369965,True
+7,"The patient became unable to walk on both lower limbs over three months, starting with groin pain and progressing to bilateral inability to bear weight.",True,True,0.9994357824325562,True
+7,Imaging revealed bilateral polyostotic fibrous dysplasia with Shepherd's crook deformity and non-union fractures of the femur neck on both sides.,True,True,0.9983962774276733,True
+7,Blood tests revealed elevated calcium and abnormal hormonal levels.,False,True,0.6804745197296143,False
+7,MRI findings showed evidence of avascular necrosis of the femur head.,False,True,0.7998743057250977,False
+8,"The patient presented with persistent fear of having cancer, along with fatigue, weakness, and weight loss, despite negative test results.",True,True,0.9971579313278198,True
+8,The patient was referred to psychiatry and was evaluated to meet the criteria for illness anxiety disorder.,True,True,0.9942797422409058,True
+8,Imaging and lab tests confirmed a diagnosis of early-stage cancer.,False,False,0.019370321184396744,True
+8,The patient was prescribed chemotherapy following the diagnosis.,False,False,0.1762012541294098,True
+9,"The patient had two prior surgeries to remove a scalp swelling, both complicated by severe bleeding, before being referred for further evaluation.",True,True,0.9955772161483765,True
+9,"Cerebral angiography revealed an arteriovenous malformation (AVM) in the left parietal region, which was later surgically removed.",True,True,0.9946523308753967,True
+9,The neurological examination revealed significant abnormalities.,False,False,0.06890150904655457,True
+9,"The AVM had direct drainage into the dural sinuses, requiring a more complex surgical approach.",False,False,0.04104176163673401,True

@@ -1,0 +1,238 @@
+===== CONVERSATION ID: 80176 =====
+
+Doctor: Good morning, Mr. [Patient's Name]. I'm Dr. [Doctor's Name]. What brings you in today?
+Patient: Good morning, doctor. I have a pain in my left arm after a fall.
+Doctor: I see. Can you tell me more about the fall and the pain you're experiencing?
+Patient: I fell and hit my left arm about three months ago. The pain has been getting worse and I can't move my arm as well as I used to.
+Doctor: Hmm, I understand. I see from your medical history that you had a surgery on your left elbow for posttraumatic arthritis when you were 18. Is that correct?
+Patient: Yes, that's correct.
+Doctor: Okay. I'd like to do a physical examination to see what's going on. Can you describe the pain you're feeling?
+Patient: It's a sharp pain in my left proximal forearm.
+Doctor: Alright. I'll examine your arm now. Can you move your arm for me?
+Patient: No, I can't. My elbow is fused at 90 degrees and I can only do 40 degrees of pronation and 60 degrees of supination.
+Doctor: I see. Your motor and sensory exam is normal at the hand, right?
+Patient: Yes, that's correct.
+Doctor: Alright. We have taken some radiographs of your forearm and elbow. They showed a minimally displaced proximal ulnar shaft fracture and an elbow arthrodesis at 90 degrees with retained hardware.
+Patient: Hmm, okay.
+Doctor: After your fall, you developed a hypertrophic nonunion of your ulnar shaft fracture, and we treated it with a cast for three months. But your motion through the nonunion site worsened, and you were unhappy with the functional limitations of your elbow arthrodesis.
+Patient: Yes, that's correct.
+Doctor: We discussed the surgical options for the ulna nonunion with you at your clinic visit three months after the fall, and we decided to proceed with conservative treatment for an additional three months.
+Patient: Yes, I remember.
+Doctor: Due to your prior surgery and history of trauma, as well as the risk of infection, we chose to avoid multiple surgeries and combine the repair of the nonunion and the conversion of the elbow arthrodesis to arthroplasty into one procedure. The stem of the ulnar component would act as an intramedullary device.
+Patient: Okay, I understand.
+Doctor: During the procedure, you were placed in a supine position and a posterior incision was performed over your elbow. We had to elevate a prior muscle flap that was used for soft tissue coverage at your index procedure. The ulnar nerve was encased in scar tissue and required a meticulous neuroplasty.
+Patient: Hmm, okay.
+Doctor: We performed a triceps splitting approach to your elbow joint and multiple buried pins were inserted.
+Patient: Alright.
+Doctor: Is there anything you don't understand or have any questions about the procedure?
+Patient: No, I think you've explained everything clearly. Thank you, doctor.
+Doctor: You're welcome. You'll need to come back for follow-up appointments to monitor your progress. If you have any concerns or questions, don't hesitate to ask.
+
+
+===== CONVERSATION ID: 72232 =====
+
+Doctor: Good morning, how are you feeling today?
+Patient: Hi doctor, I'm not feeling great. I have been experiencing pain in my knees for over a year now.
+Doctor: I see. You were referred to our clinic for recurrent attacks of pain in both knees, correct?
+Patient: Yes, that's correct.
+Doctor: Can you tell me more about the pain you have been experiencing?
+Patient: Well, it started about a year ago with severe pain over the medial aspect of my left knee. It lasted for two weeks and it was so bad that I couldn't walk. The pain increased when I did any weight-bearing activities.
+Doctor: I understand. Did you have any history of trauma before the onset of your knee pain?
+Patient: No, I didn't.
+Doctor: Okay, let me take a look. (Examines the patient's knee) Hmm, I can see that there is severe tenderness over the medial side of your knee with mild effusion and moderate limitation of range of motion. There is no erythema or increased warmth of the knee.
+Patient: Yes, that's what I've been experiencing.
+Doctor: We have done an MRI of your left knee and it showed a moderate-sized focal area of marrow edema/contusion involving the medial femoral condyle in mid and anterior parts predominantly along the articular surface.
+Patient: What does that mean, doctor?
+Doctor: It means that there is some injury to the bone in your knee. But don't worry, we have prescribed diclofenac sodium 50 mg twice daily for you and advised you to avoid prolonged weight-bearing activities.
+Patient: Okay, I see.
+Doctor: And it seems like the pain subsided and resolved over the next few weeks, is that correct?
+Patient: Yes, that's correct.
+Doctor: However, three months later, you developed spontaneous new onset of pain involving the lateral aspect of the same knee. And the MRI showed bone marrow edema involving the lateral femoral condyle with complete resolution of the bone marrow edema of the medial femoral condyle.
+Patient: Yes, that's right.
+Doctor: We treated you conservatively with NSAIDs and physiotherapy and advised you to use a cane to minimize weight bearing on the diseased knee.
+Patient: Yes, I remember.
+Doctor: And in April of this year, you developed gradual pain over the medial side of your right knee with no obvious swelling.
+Patient: Yes, that's correct.
+Doctor: And the MRI of your right knee showed a moderate-sized focal area of marrow edema involving the medial tibial plateau medially and anteriorly.
+Patient: Yes, that's right.
+Doctor: We treated you in a similar fashion to the previous episode. And four months later, the pain got more severe, is that correct?
+Patient: Yes, that's right.
+Doctor: And another MRI of your right knee showed extensive marrow edema involving the medial femoral condyle with complete recovery of the medial tibial plateau bone marrow edema noted in the previous MRI.
+Patient: Yes, that's correct.
+Doctor: Okay, I see. I will have to refer you to an orthopedic specialist for further evaluation and treatment. In the meantime, please continue to take your medications and avoid any weight-bearing activities that may worsen your condition.
+Patient: Okay, doctor. Thank you.
+
+
+===== CONVERSATION ID: 31864 =====
+
+Doctor: Good morning, how are you feeling today?
+Patient: Not so good, doctor. I'm here because I can't walk.
+Doctor: I understand. Can you tell me a little bit about your history?
+Patient: Yes, I've had a long history of osteomalacia. I've been unable to walk for the last 4 years because of severe weakness and pain in my bones.
+Doctor: Hmm, I see. Can you tell me more about the pain?
+Patient: Sure. I reported that for the last 2 years, I was so weak that I couldn't even turn over in bed. The pain was all over my body.
+Doctor: I understand. Can you tell me when your condition started?
+Patient: It started when I was a baby. I didn't start walking until I was 2.5 years old. When I started school, I could walk but I couldn't run.
+Doctor: I see. And did your family seek medical help for your condition?
+Patient: No, we were poor and couldn't afford it.
+Doctor: I understand. Can you tell me about your marriage and pregnancy?
+Patient: I got married at a young age of 15 and got pregnant soon after that. During my pregnancy, I had difficulty walking and pain in my legs. I needed assistance to rise from a sitting position and was told I would need a cesarean section because I had a contracted pelvis. But I went into labor before I was able to have a cesarean section and delivered vaginally. I developed a fracture of the pubic rami during delivery.
+Doctor: Hmm, that sounds very difficult. And how did your condition worsen over the years?
+Patient: Over the following years, I had more difficulty walking and needed assistance climbing stairs. I went to several orthopedic surgeons and was diagnosed with osteomalacia. I was given calcium and vitamin D, but there was no improvement. I eventually became bedridden.
+Doctor: I see. Were you given any other treatments?
+Patient: Yes, I was also given calcitriol in small doses for short periods of time, 0.25 mg daily. But I stopped all treatments when I didn't see any improvement in my condition.
+Doctor: I understand. Were you seen by a neurologist?
+Patient: Yes, I was. They found that I had a normal nerve conduction study and was told there was no evidence of neurological disease.
+Doctor: That's good to hear. Do you have a family history of this condition?
+Patient: No, there's no history of this condition in my parents, siblings, or other relatives.
+Doctor: I see. Can you tell me about your physical examination when you first presented to the clinic?
+Patient: Sure. I was 144 cm tall and weighed 49 kg. I was much shorter than the rest of my family.
+Doctor: I understand. Based on your history and examination, it sounds like you have osteomalacia. I'll order some tests to confirm the diagnosis. In the meantime, please be sure to follow up with me for further instructions.
+Patient: Okay, doctor. Thank you.
+
+
+===== CONVERSATION ID: 26809 =====
+
+Doctor: Hi there, I am Dr. Smith. How can I help you today?
+Patient: Hi, my daughter was admitted to the hospital a few days ago.
+Doctor: Okay, let me take a look at her report first. So, she's a 24-day-old female baby, right?
+Patient: Yes, that's correct.
+Doctor: And she presented with dyspnea and fever, is that right?
+Patient: Yes, she was having trouble breathing and had a high fever.
+Doctor: Hmm, I see. Let me ask you a few questions related to her symptoms. Did she have any cough or chest pain?
+Patient: No, she didn't have any cough or chest pain.
+Doctor: Okay. And did you notice any wheezing or crackles when she was breathing?
+Patient: No, I didn't hear anything like that.
+Doctor: Alright. The examination showed decreased air entry on the left side, right?
+Patient: Yes, that's correct.
+Doctor: And the chest radiograph showed what looked like a consolidation of that lung and air-filled bowel loops inside the chest.
+Patient: Yes, that's what the report said.
+Doctor: And the ultrasound examination also identified intrathoracic ipsilateral kidney, correct?
+Patient: Yes, that's right.
+Doctor: So, a computed tomography of her thorax was performed, which confirmed the left-sided diaphragmatic defect with large and small bowel and a normal looking, completely intrathoracic, ipsilateral left kidney and adrenal gland.
+Patient: Yes, that's what the report said.
+Doctor: And the baby was delivered by spontaneous vaginal delivery with no antenatal diagnosis, right?
+Patient: Yes, that's correct.
+Doctor: And she had normal Apgar score and did not require any resuscitation.
+Patient: Yes, she was fine after birth.
+Doctor: Good. The procedure was performed in left lateral decubitus position, right?
+Patient: Yes, that's what I heard.
+Doctor: And a 5 mm camera port was inserted by open technique in anterior axillary and two 3 mm working ports were inserted under vision on either side of camera port.
+Patient: Yes, that's correct.
+Doctor: And the examination confirmed the CT findings, right?
+Patient: Yes, that's what the report said.
+Doctor: And the herniated large and small bowel was pushed and reduced into the abdominal cavity through the diaphragmatic defect which then revealed a completely intrathoracic kidney encased in Gerota's fascia.
+Patient: Yes, that's right.
+Doctor: And the kidney was then reduced into the abdominal cavity retroperitoneally by pushing it down through the diaphragmatic defect.
+Patient: Yes, that's what I heard.
+Doctor: And a primary repair using interrupted nonabsorbable sutures was achieved without tension.
+Patient: Yes, that's what the report said.
+Doctor: And initially the gas pressure during the reduction in hernia contents was kept at 6 mm Hg but was then reduced to 4 mm Hg during closure of the defect.
+Patient: Yes, that's correct.
+Doctor: And a chest drain was left in situ through the 5 mm port site at the end of procedure as there was violation of the pleura.
+Patient: Yes, that's what I heard.
+Doctor: The baby had uneventful recovery and was extubated within 24 hours and chest drain was removed after 48 hours.
+Patient: Yes, she was doing much better after that.
+Doctor: Good. And the renal ultrasound scan showed a correctly positioned kidney with good perfusion and no signs of obstruction.
+Patient: Yes, that's what the report said.
+Doctor: And she was discharged on day 5 postoperatively and is being followed up as an outpatient.
+Patient: Yes, she's been doing well since then.
+Doctor: That's great to hear. Her most recent renal ultrasound scan done 3 years postoperatively showed well and equally perfused kidneys with comparable renal volumes bilaterally without any evidence of hydronephrosis or hydroureter, or recurrence.
+Patient: Yes, she's been doing great. Thank you, doctor.
+Doctor: You're welcome. If you have any concerns or questions, please feel free to ask.
+Patient: Okay, I will. Thank you, doctor.
+Doctor: You're welcome. Have a good day.
+
+
+===== CONVERSATION ID: 149866 =====
+
+Doctor: Good morning, what brings you here today?
+Patient: Good morning, doctor. I have been unable to walk on both my lower limbs for the past three months.
+Doctor: Hmm, I see. Can you tell me more about this problem? When did it start and how did it progress?
+Patient: About three months ago, I started having pain in my right groin while walking. I was limping and swaying to either side. Then, I couldn't bear weight on my right lower limb. 
+Doctor: I see. And what happened after that?
+Patient: A week later, I had similar pain in my left groin and couldn't bear weight on either lower limb. I've been bedridden since then.
+Doctor: Okay. Have you had any other symptoms besides the inability to walk?
+Patient: No, just the pain in my groins and the inability to walk.
+Doctor: Alright. Based on your symptoms and our clinical findings, it seems that you have a coxa vara deformity of your bilateral hips with a possibility of a bilateral non-union of the pathological fracture of the femur neck.
+Doctor: There was no evidence of any endocrine disturbance or altered pigmentation, or precocious puberty.
+Doctor: Our imaging showed that you have suffered from polyostotic fibrous dysplasia with bilateral Shepherd's crook deformity of the proximal femur with bilateral non-union of the pathological fracture of the neck femur.
+Doctor: The imaging of the other bones showed evidence of the fibrous dysplastic lesions in the shaft of your left tibia.
+Doctor: The magnetic resonance scanning of your bilateral hip region showed features consistent with fibrous dysplasia of the proximal femur shaft along with a sub-capital fracture of the femur neck, without evidence of avascular necrosis of the femur head.
+Doctor: All of your blood and serum biochemical tests, such as your hemoglobin, total and differential white cell counts, erythrocyte sedimentation rate, C-reactive protein, calcium, phosphorus, alkaline phosphatase levels, and all of your hormonal studies were within normal limits.
+Doctor: Based on all of these findings, we have decided to do both correction of the deformity to realign the head, neck, and shaft, and to achieve valgus at the neck-shaft region and a horizontal configuration neck fracture, increasing the chances of union of the pathological fracture of the neck femur, in one stage, each side at a time.
+Doctor: On the right side, we first did an oblique osteotomy from just distal to the greater trochanter.
+Doctor: This procedure will help to correct your deformity and realign your bones to allow you to walk again.
+Doctor: You will need to come back for follow-up appointments so that we can monitor your progress and make sure that everything is healing properly.
+Doctor: Is there anything you would like to ask or discuss before we proceed with the next step?
+Patient: No, I think you've explained everything clearly. Thank you, doctor.
+Doctor: You're welcome. I'll see you at your next appointment. Take care.
+
+
+===== CONVERSATION ID: 87064 =====
+
+Doctor: Good morning, sir. How can I help you today?
+Patient: Good morning, doctor. I'm here because I have been concerned with having a cancer that would give me only a few days to live.
+Doctor: Hmm, I see. Can you tell me a little more about your symptoms?
+Patient: I've been feeling tired and weak, and I've been losing weight.
+Doctor: Okay. We'll start by taking a detailed history and documenting your symptoms.
+Patient: Okay.
+Doctor: And we'll also perform some physical examinations to check for any signs of cancer.
+Patient: All right.
+Doctor: And we'll order some radiological and pathological investigations to rule out cancer.
+Patient: Okay.
+Doctor: After we get the results, we'll create a management plan for you based on the findings.
+Patient: All right.
+Doctor: The results of the investigations came back and they were all negative for cancer.
+Patient: What do you mean? I'm sure I have cancer.
+Doctor: I understand that you're concerned, but the tests came back negative.
+Patient: I don't believe it.
+Doctor: I understand that you're not satisfied with the results, so we've referred you to the Psychiatry Department to be evaluated.
+Patient: What do you mean by that?
+Doctor: We want to see if there might be a nonorganic cause for your symptoms, either psychological or mental.
+Patient: I see.
+Doctor: The hospital administration has reported your case to the department of medical eligibility, addressing the issue of your continuous visits to the primary health care center with very variable symptoms, nonconclusive diagnosis, and an unconvinced patient.
+Patient: What does that mean for me?
+Doctor: It means that your file has been temporarily limited to the psychiatry department, and we want you to visit the psychiatrist to be evaluated psychologically.
+Patient: I'm not happy about this, but I'll do it.
+Doctor: The appointment with the psychiatrist has been booked, and a full psychological and social evaluation will be performed.
+Patient: Okay.
+Doctor: The evaluation revealed that you fit the criteria of the illness anxiety disorder, in which you have a persistent belief of having a serious disease for at least six months.
+Patient: I see.
+Doctor: This persistent occupation with this belief is disabling and limiting you from having a normal life.
+Patient: I understand.
+
+
+===== CONVERSATION ID: 123006 =====
+
+Doctor: Hi, how are you feeling today?
+Patient: I'm okay, doctor.
+Doctor: Can you tell me what happened that brought you here today?
+Patient: Yes, I have a swelling on my scalp that started a year ago and has gradually gotten worse over the past six months. I had surgery to remove it, but the bleeding started at the beginning of the operation and the procedure was terminated.
+Doctor: I see. Did you have any other symptoms besides the swelling?
+Patient: No, just the swelling.
+Doctor: Okay. And did you have any imaging guidance during the surgery?
+Patient: No, I had the surgery under local anesthesia without any guidance.
+Doctor: I see. And after the first surgery, did you have any other problems?
+Patient: Yes, five months later, the swelling increased and I saw another physician. They performed a cerebral magnetic resonance imaging and felt that it was a simple skin lesion that could be completely removed. But when I had the second surgery, I experienced severe bleeding.
+Doctor: Okay. And that's why you were referred to our clinic, right?
+Patient: Yes, that's correct.
+Doctor: Alright. Can you tell me about your physical examination?
+Patient: Sure. The exam showed a painful mass lesion measuring 5 cm × 4 cm × 4 cm in the left parietal region at the vertex level. I didn't have any other complaints except for the esthetic problem.
+Doctor: Okay. And what were the results of your neurological examination?
+Patient: The results were normal.
+Doctor: Alright. After considering all the information, we performed a cerebral MR angiography and found a vascular mass lesion in the left parietal region that was supplied by the branches of the left external carotid artery. But the venous drainage could not be clearly identified.
+Patient: Hmm.
+Doctor: So, we performed a conventional cerebral angiography and detected an AVM in the left parietal region that was supplied via the branches of the left temporalis superficial artery, left meningeal media artery, and right temporalis superficialis artery.
+Patient: Okay.
+Doctor: The lesion didn't have an intracranial component and didn't have direct drainage into the dural sinuses. So, we performed a surgical treatment under general anesthesia in the supine position with your head elevated at a 30° angle.
+Patient: Okay.
+Doctor: The skin flap was removed with a horseshoe incision considering the vascularization of the scalp. The vascular lesion in the soft tissue was dissected, and the malformation was revealed. Initially, the supplying arteries of the lesion were closed, and later the lesion was completely removed along with its nidus.
+Patient: Okay.
+Doctor: The bone underlying the lesion had become.
+Patient: Hmm.
+Doctor: So, you need to come back for a follow-up in a few weeks to make sure everything is healing properly. Do you have any questions or concerns?
+Patient: No, I don't think so. Thank you, doctor.
+Doctor: No problem. If anything comes up, feel free to reach out to us. Take care.
+
+

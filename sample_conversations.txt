@@ -1,0 +1,96 @@
+===== CONVERSATION ID: 155216 =====
+
+Doctor: Good morning, what brings you to the Outpatient department today?
+Patient: Good morning doctor, I have some discomfort in my neck and lower back, and I'm not able to maintain an erect posture.
+Doctor: Hmm, okay. Can you tell me more about the discomfort?
+Patient: Yes, I tend to fall on either side when I stand up from a sitting position, and my head is always turned to the right and upwards.
+Doctor: I see. Are you experiencing any pain in your neck?
+Patient: Yes, I have pain and discomfort in my neck.
+Doctor: Okay. And what about your back?
+Patient: There is a sideways bending in my lumbar region. To counter the abnormal positioning of my back and neck, I have to keep my limbs in a specific position to allow my body weight to be supported.
+Doctor: I understand. Does this restriction of body movements affect your daily life?
+Patient: Yes, I need assistance in standing and walking, and my parents have to help me with my daily chores, including all activities of self-care.
+Doctor: I see. How long have you been experiencing these difficulties?
+Patient: I've been experiencing these difficulties for the past four months since I was introduced to olanzapine tablets for the control of my exacerbated mental illness.
+Doctor: I see. And you've been diagnosed with bipolar affective disorder, correct?
+Patient: Yes, I was diagnosed with bipolar affective disorder seven years ago.
+Doctor: And you've been taking olanzapine for your mental illness for seven years, correct?
+Patient: Yes, I have. My first episode of the affective disorder was mania when I was eleven, and I've been taking olanzapine tablets in 2.5-10 mg doses per day at different times.
+Doctor: I see. So, you developed pain and discomfort in your neck within the second week of being put on olanzapine at a dose of 5 mg per day, correct?
+Patient: Yes, that's correct. The sustained and abnormal contraction of my neck muscles pulls my head to the right in an upward direction.
+Doctor: I see. And these features have persisted for the first three years of your illness with a varying intensity, distress, and dysfunction, correct?
+Patient: Yes, that's correct. The intensity, distress, and dysfunction tend to correlate with the dose of olanzapine.
+Doctor: I see. And apart from a brief period of around three weeks when you were given trihexyphenidyl 4 mg per day for rigidity in your upper limbs, you were not prescribed any other psychotropic medication, correct?
+Patient: Yes, that's correct. The rigidity showed good response to trihexyphenidyl 4 mg per day.
+Doctor: Okay. I'm going to order some tests for you, and I'll be able to give you a proper diagnosis after that.
+Patient: Okay, doctor.
+Doctor: I'll also instruct you on follow-up requirements.
+Patient: Okay, thank you, doctor.
+
+
+===== CONVERSATION ID: 77465 =====
+
+Doctor: Hi, how are you feeling today?
+Patient: Hi doctor, I have this dump pain on my right back and a swelling right there for several weeks.
+Doctor: Hmm, I see. Can you describe the pain a little more?
+Patient: It's like a dull ache and it hurts more when I move.
+Doctor: Okay. I understand. And you said you're in good state and very active?
+Patient: Yes, I am.
+Doctor: That's good to hear. Have you had any health problems in the past?
+Patient: Well, I had a thoracic trauma at work one year ago.
+Doctor: I see. And what was the diagnosis for that?
+Patient: I was diagnosed with a simple fracture of the 9th right rib.
+Doctor: Okay. After the X-ray, we decided to perform a CT-scan of the thorax, and it revealed a tumor of the thoracic wall in the right hemithorax.
+Patient: Really?
+Doctor: Yes, it measured 8 × 4 cm and had a heterogeneous density inside of it. The tumor had involved and destructed the 9th rib and was lying even in two adjacent intercostal spaces.
+Patient: That sounds serious.
+Doctor: Yes, it is. But the good news is that it didn't involve the lung and muscular layers. On lung window of the CT-scan, we saw micronodular infiltrations of both lungs with diameters up to 5 mm and only one nodule in lower lobe of the right lung with diameter almost 1 cm.
+Patient: Hmm.
+Doctor: The mediastinum was without enlarged lymph nodes and no other lesion was seen in adjacent organs. The conclusion of the radiologist was that probably this was the case of a malignant tumor of the thoracic wall with secondary lesions in both lungs.
+Patient: So what do we do now?
+Doctor: We need to perform a biopsy of the tumor to confirm the diagnosis.
+Patient: Okay.
+Doctor: Because there was not a correlation between the clinical picture of the patient and the conclusion of the radiology, we decided to perform frozen biopsy of the lesions of the right lung and an excision biopsy of the tumor of the thoracic wall.
+Patient: And what happened after that?
+Doctor: Through a small posterior thoracotomy at 7th intercostal space, we sampled five nodular lesions from the right lung and a sample from the tumor. None of these samples resulted positive for malignant cells.
+Patient: That's great!
+Doctor: Yes, it is. In such conditions, we considered it more realistic to perform an oncologic resection of the tumor of the thoracic wall.
+Patient: What does that mean?
+Doctor: We resected three ribs where the 8th and 9th ribs were involved in the tumor.
+Patient: Okay.
+Doctor: You need to follow up with us regularly to make sure everything is going well.
+Patient: Of course, doctor. Thank you.
+
+
+===== CONVERSATION ID: 133948 =====
+
+Doctor: Hello, what brings you to the hospital today?
+Patient: Hi, I have been experiencing pain and restricted range of motion in my left hip joint for two months now. I also have a gait disturbance.
+Doctor: I see. Can you tell me more about your chief complaint?
+Patient: Sure. I have been having severe pain in my left hip that gets worse when I try to flex or rotate it. And my gait is also affected because of the pain.
+Doctor: Hmm, I understand. Can you tell me if you have any lifestyle habits or comorbidities that may have caused this?
+Patient: No, I don't think so.
+Doctor: Alright. Let me take a look at your physical examination results.
+[Doctor examines patient's physical examination results]
+Doctor: Yes, it looks like you have a severe gait disturbance secondary to hip pain, which is aggravated by hip joint flexion or rotation. And it also says here that there is no lifestyle habits or comorbidities thought to cause femoral head AVN.
+Patient: Hmm.
+Doctor: An anteroposterior view of your left hip revealed sclerosis and collapse of the femoral head and dysplasia of the hip. And the magnetic resonance imaging scan showed an increased amount of joint fluid and bone marrow edema in your left hip.
+Patient: Okay.
+Doctor: And we also detected femoral head necrosis on the contralateral side, but you didn't complain of any pain.
+Patient: That's correct.
+Doctor: So, based on the results, we diagnosed you with idiopathic osteonecrosis of the femoral head. And you underwent THA for treatment.
+Patient: Yes, I did.
+Doctor: And it says here that you were discharged in good condition three weeks after the surgery without specific complications, and you followed up via regular outpatient visits.
+Patient: Yes, that's right.
+Doctor: But then, you complained of pain and limited ROM in the contralateral hip joint and gait disturbance one year after the initial surgery. And your symptoms continued for two months and increased over the following three weeks.
+Patient: Yes, that's correct.
+Doctor: And then, you underwent a second THA one year after the first THA of the left hip. And you were discharged in good condition after the surgery without specific complications, and followed up via regular outpatient visits.
+Patient: Yes, that's right.
+Doctor: At the time of the second surgery, you were 7 kg heavier than you were at the time of the first procedure and developed a moderate moon face, signs that were initially overlooked as weight gain.
+Patient: Yes, that's correct.
+Doctor: And then, you complained of intensifying feelings of helplessness and central obesity and muscle mass reduction in both the upper and lower limbs, which were aggravated over a three-month period of outpatient follow-up after the second surgery.
+Patient: Yes, that's right.
+Doctor: But these signs were not significant enough to warrant further investigation. And one year after the second surgery, you were referred to the Department of Cardiology in our hospital due to a progressive worsening of central.
+Patient: Yes, that's correct.
+
+
