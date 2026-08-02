@@ -1,0 +1,6 @@
+requests
+python-dotenv
+huggingface_hub
+datasets
+streamlit
+pandas
